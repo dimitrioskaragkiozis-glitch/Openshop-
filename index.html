@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Το e-Shop μου</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#1565c0;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.product{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.product img{
+    width:100%;
+    border-radius:8px;
+}
+
+button{
+    background:#0d47a1;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Το e-Shop μου</h1>
+<p>Καλώς ήρθατε</p>
+</header>
+
+<nav>
+<a href="#">Αρχική</a>
+<a href="#">Προϊόντα</a>
+<a href="#">Κατηγορίες</a>
+<a href="#">Επικοινωνία</a>
+<a href="#">Καλάθι 🛒</a>
+</nav>
+
+<section class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/300x250" alt="">
+<h3>Προϊόν 1</h3>
+<p>29,90 €</p>
+<button>Προσθήκη στο καλάθι</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x250" alt="">
+<h3>Προϊόν 2</h3>
+<p>49,90 €</p>
+<button>Προσθήκη στο καλάθι</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x250" alt="">
+<h3>Προϊόν 3</h3>
+<p>79,90 €</p>
+<button>Προσθήκη στο καλάθι</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 Το e-Shop μου
+</footer>
+
+</body>
+</html>
